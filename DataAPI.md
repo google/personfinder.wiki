@@ -129,9 +129,18 @@ By default, these feeds return the most recently added person records or note re
 </li><li><code>min_entry_date</code>: Return only results with an entry_date greater than or equal to the specified timestamp, which should be in UTC in <code>yyyy-mm-ddThh:mm:ssZ</code> format. If this parameter is specified, results will be returned in forward chronological order.<br>
 </li><li><code>person_record_id</code>: Return only notes for this person record. This parameter is only valid for the note feed.</li></ul>
 
-You can use the <code>person_record_id</code> parameter to subscribe to a feed of notes on a specific person.<br>
-<br>
-If you need to keep another database synchronized with the Google Person Finder database, use the <code>min_entry_date</code> and <code>skip</code> parameters to download incremental updates. Use the latest <code>entry_date</code> you have previously received from Google Person Finder as the <code>min_entry_date</code> for your first request. Then take the latest <code>entry_date</code> in the batch you receive, and use it as the <code>min_entry_date</code> for your next request. Use the <code>skip</code> parameter to skip the records you already received that have the same <code>entry_date</code>. This algorithm is implemented by <a href='http://code.google.com/p/googlepersonfinder/source/browse/tools/download_feed.py'>tools/download_feed.py</a>.<br>
+You can use the <code>person_record_id</code> parameter to subscribe to a feed of notes on a specific person.
+
+[google/personfinder Github repository](https://github.com/google/personfinder) contains a command line tool to hit this API: [tools/download_feed.py](https://github.com/google/personfinder/blob/master/tools/download_feed.py). Usage example:
+
+    # Download the person feed:
+    ./tools/download_feed.py --key=43HxMWGBijFaYEr5 --min_entry_date=2010-01-01 --out=persons.csv \
+        https://www.google.org/personfinder/test/feeds/person 
+    # Download the note feed:
+    ./tools/download_feed.py --notes --key=43HxMWGBijFaYEr5 --min_entry_date=2010-01-01 --out=notes.csv \
+        https://www.google.org/personfinder/test/feeds/note
+
+If you need to keep another database synchronized with the Google Person Finder database, use the <code>min_entry_date</code> and <code>skip</code> parameters to download incremental updates. Use the latest <code>entry_date</code> you have previously received from Google Person Finder as the <code>min_entry_date</code> for your first request. Then take the latest <code>entry_date</code> in the batch you receive, and use it as the <code>min_entry_date</code> for your next request. Use the <code>skip</code> parameter to skip the records you already received that have the same <code>entry_date</code>. This algorithm is implemented by [tools/download_feed.py](https://github.com/google/personfinder/blob/master/tools/download_feed.py).<br>
 <br>
 We also recommend that you use the <code>min_entry_date</code> parameter in the above fashion whenever you need to scan a large number of records.  (The <code>skip</code> parameter is limited to a maximum value of 800 due to limitations in the App Engine datastore, so using <code>skip</code> alone will not let you scan all the records.)<br>
 <br>
