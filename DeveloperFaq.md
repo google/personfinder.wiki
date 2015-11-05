@@ -58,3 +58,37 @@ To go back to a clean state, you have to remove the broken line from the file <c
 If Error is '<code>tools/unit_tests: line 7: nosetests: command not found</code>. It means you did not install <b>Nose</b> for running unittests. Install it using  <code>sudo easy_install nose</code>.<br>
 <br>
 <table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
+
+### How to read/write config values ###
+
+Read/write global (repository independent) configs:
+
+    import config
+    config.get("conf_name")
+    config.set(conf_name="conf_value")
+
+Read/write repository specific configs:
+
+    import config
+    config.get_for_repo("japan", "conf_name")
+    config.set_for_repo("japan", conf_name="conf_value")
+
+Read/write configs in command line for Person Finder running locally:
+
+    $ ./tools/console localhost:8000
+    config.get("conf_name")
+    config.set(conf_name="conf_value")
+    config.get_for_repo("japan", "conf_name")
+    config.set_for_repo("japan", conf_name="conf_value")
+
+Read/write configs in Person Finder running on AppEngine:
+
+    $ ./tools/console my-app-id.appspot.com
+    User e-mail: $YOUR_GMAIL_ADDRESS
+    Password: $YOUR_APPLICATION_SPECIFIC_PASSWORD
+    config.get("conf_name")
+    config.set(conf_name="conf_value")
+    config.get_for_repo("japan", "conf_name")
+    config.set_for_repo("japan", conf_name="conf_value")
+
+Go to https://security.google.com/settings/security/apppasswords?pli=1 to get your application specific password.
