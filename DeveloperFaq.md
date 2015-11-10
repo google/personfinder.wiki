@@ -92,3 +92,10 @@ Read/write configs in Person Finder running on AppEngine:
     config.set_for_repo("japan", conf_name="conf_value")
 
 Go to https://security.google.com/settings/security/apppasswords?pli=1 to get your application specific password.
+
+### How to run part of unit/server tests ###
+
+    $ ./tools/unit_tests -k APITests  # Test class name
+    $ ./tools/unit_tests -k test_sms_render_person  # Test method name
+    $ ./tools/server_tests -k PersonNoteTests  # Test class name
+    $ ./tools/server_tests -k test_seeking_someone_regular_by_full_text_search  # Test method name
