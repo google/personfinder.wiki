@@ -42,25 +42,20 @@ You will probably be happiest if you do these steps in order.<br>
 
 <h2>Step 3. Run the app locally</h2>
 
-All the following commands should be done from the application directory (the <code>pf</code> directory we created in the previous step).<br>
-<br>
+All the following commands should be done from the application directory (the <code>pf</code> directory we created in the previous step).
+
 <blockquote><code>cd pf</code></blockquote>
 
-In one terminal, start a local server with this command:<br>
-<br>
+In one terminal, start a local server with this command:
+
 <blockquote><code>tools/gae run app --port=8000</code> <font color='#ccc'># Brings up a local dev_appserver on port 8000</font></blockquote>
 
-If this is the first time to run Person Finder on your machine, open a separate terminal and enter this command to initialize the datastore:<br>
-<br>
-<blockquote><code>tools/console :8000 -c 'setup_datastore()'</code> <font color='#ccc'># Connects to localhost:8000 and executes setup_datastore()</font></blockquote>
+Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8000/</a> in a browser.
 
-This will connect to your app and create a few example repositories such as "haiti" and "japan".
+If this is the first time to run Person Finder on your machine, the page should show [Setup datastore] button at the top. Click it to initialize the database. It also creates a few example repositories such as "haiti" and "japan", which will appear in the list on the left of the homepage. See the next section to know what is "repository".
 
-<h2>Step 4. Try the app!</h2>
+You can also run tests like this:
 
-Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8000/</a> in a browser, where you'll see the repositories listed on the left.<br>
-<br>
-You can also run tests like this:<br>
 <blockquote><code> tools/all_tests </code></blockquote>
 
 You may see some warning about the version of Python but it is okay to ignore it now.
@@ -69,7 +64,7 @@ To make UI localization work, you need to run:
 
     $ tools/update_messages
 
-<h2>Step 5. (optional) Set up additional repositories</h2>
+<h2>Step 4. (optional) Set up additional repositories</h2>
 
 Person Finder usually has one repository per crisis incident.  Each repository can be customized with a title, set of languages, announcements, and other settings.<br>
 <br>
@@ -87,13 +82,9 @@ Next, upload your code to AppEngine by this command. Replace my-app-id with the 
 
     tools/gae update app -A my-app-id --oauth2 --noauth_local_webserver
 
-If this is the first time to run Person Finder on the AppEngine app, enter this command to initialize the datastore:
-
-    tools/console my-app-id.appspot.com -c 'setup_datastore()'
-
-This will connect to your app and create a few example repositories such as "haiti" and "japan".
-
 Now, your Person Finder is available at: http://my-app-id.appspot.com/
+
+If this is the first time to run Person Finder on the AppEngine app, click [Setup datastore] button on the top of the page.
 
 Some tips:
 
