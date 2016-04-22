@@ -5,8 +5,13 @@ The Person Finder application stores and exports records using the People Finder
 
 If you'd like to automatically detect when Google Person Finder launches a new repository, see [RepositoryFeed](https://github.com/google/personfinder/wiki/RepositoryFeed).
 
-<br>
+<h3>Table of contents</h3>
+- [Requesting an API key for an existing Person Finder repository](#request_api_key)
+- [Using the Person Finder search API](#search)
+- [Uploading data into Person Finder](#write)
+- [Downloading data from Person Finder](#read)
 
+<a name="request_api_key"/>
 <h3>Requesting an API key for an existing Person Finder repository</h3>
 
 To search, download data from, or upload data to an existing Google Person Finder repository, you need an API key.  <font color='#a00'>Note: You don't need an API key from Google for instances of the Person Finder application that you launch yourself.  API keys from Google are only required for access to repositories hosted at google.org/personfinder that Google manages for major disaster events.</font>
@@ -21,7 +26,10 @@ When Google receives a request for an API key, we may evaluate the request based
 <br>
 <br>
 
+<a name="search"/>
 <h3>Using the Person Finder search API</h3>
+
+To use this API, you must apply for "Search" access type described above.
 
 You can access the search API here:<br>
 <br>
@@ -37,7 +45,10 @@ When displaying any content accessed via the API to a user, you must display a l
 <br>
 <br>
 
+<a name="write"/>
 <h3>Uploading data into Person Finder</h3>
+
+To use this API, you must apply for "Write" access type described above.
 
 You can also push one or more PFIF records to the Person Finder by posting an XML file to the following URL:<br>
 <br>
@@ -115,7 +126,10 @@ Google will treat all PFIF records submitted through Google Person Finder and th
 <br>
 <br>
 
+<a name="read"/>
 <h3>Downloading data from Person Finder</h3>
+
+To use this API, you must apply for "Read" access type described above.
 
 PFIF 1.4 person and note feeds are available here:<br>
 <br>
