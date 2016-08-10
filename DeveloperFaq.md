@@ -84,14 +84,10 @@ Read/write configs in command line for Person Finder running locally:
 Read/write configs in Person Finder running on AppEngine:
 
     $ ./tools/console my-app-id.appspot.com
-    User e-mail: $YOUR_GMAIL_ADDRESS
-    Password: $YOUR_APPLICATION_SPECIFIC_PASSWORD
     config.get("conf_name")
     config.set(conf_name="conf_value")
     config.get_for_repo("japan", "conf_name")
     config.set_for_repo("japan", conf_name="conf_value")
-
-Go to https://security.google.com/settings/security/apppasswords?pli=1 to get your application specific password.
 
 ### How to run part of unit/server tests ###
 
