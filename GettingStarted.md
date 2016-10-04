@@ -35,6 +35,10 @@ You will probably be happiest if you do these steps in order.<br>
 </li><li>Mac OS 10.7: <a href='http://www.ellert.se/PKGS/gettext-0.18.1.1/10.7/gettext.pkg.tar.gz'>Download</a>, double-click, and install.<br>
 </li><li>Mac OS 10.8: <a href='http://www.ellert.se/PKGS/gettext-0.18.1.1-u/10.8/gettext.pkg.tar.gz'>Download</a>, double-click, and install.</li></ul>
 
+**lxml** 3.5.0 or later - for running server tests
+* ```sudo pip install lxml```
+* Before 3.5.0 doesn't work.
+
 <h2>Step 2. Get the code</h2>
 
 <ul><li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
