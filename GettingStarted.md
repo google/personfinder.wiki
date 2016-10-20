@@ -58,17 +58,21 @@ Now you should be able to use the app by going to <a href='http://localhost:8000
 
 If this is the first time to run Person Finder on your machine, the page should show [Setup datastore] button at the top. Click it to initialize the database. It also creates a few example repositories such as "haiti" and "japan", which will appear in the list on the left of the homepage. See the next section to know what is "repository".
 
-You can also run tests like this:
-
-<blockquote><code> tools/all_tests </code></blockquote>
-
-You may see some warning about the version of Python but it is okay to ignore it now.
-
 To make UI localization work, you need to run:
 
     $ tools/update_messages
 
-<h2>Step 4. (optional) Set up additional repositories</h2>
+<h2>Step 4. Run tests</h2>
+
+To run both the unit and server tests, **shut down Person Finder app you ran in Step 3** (by pressing Ctrl+C) and run:
+
+    tools/all_tests
+
+It's expected that PhotoTests fails if you skipped installation of PIL above.
+
+See [[HowToTest]] for more advanced way to run tests (e.g., run unit and server tests separately, run only a specific test).
+
+<h2>Step 5. (optional) Set up additional repositories</h2>
 
 Person Finder usually has one repository per crisis incident.  Each repository can be customized with a title, set of languages, announcements, and other settings.<br>
 <br>
