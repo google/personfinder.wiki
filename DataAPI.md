@@ -22,9 +22,7 @@ To search, download data from, or upload data to an existing Google Person Finde
 </li><li>Write: Allows you to publish records to the database.<br>
 </li><li>Read: Allows you to retrieve all records in the database.</li></ul></li></ul>
 
-When Google receives a request for an API key, we may evaluate the request based on factors including the motivation for the request and the likelihood that the request will meaningfully expand the usefulness of Person Finder and its accessibility to users. Google reserves the right to grant or deny a request for an API key for any reason, in its sole discretion. Any entity requesting an API key must agree to the <a href='http://code.google.com/p/googlepersonfinder/wiki/TermsOfService'>Person Finder API Terms of Service</a>.<br>
-<br>
-<br>
+When Google receives a request for an API key, we may evaluate the request based on factors including the motivation for the request and the likelihood that the request will meaningfully expand the usefulness of Person Finder and its accessibility to users. Google reserves the right to grant or deny a request for an API key for any reason, in its sole discretion. Any entity requesting an API key must agree to the [[Person Finder API Terms of Service|TermsOfService]].
 
 <a name="search"/>
 <h3>Using the Person Finder search API</h3>
