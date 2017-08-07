@@ -12,7 +12,7 @@ By using this API, you consent to be bound by these terms in addition to the Goo
 
 ### Section 3: Data Protection ###
  
-To the extent that You access, use or otherwise process (i) any information that directly or indirectly identifies a natural person; or (ii) information that is not specifically about an identifiable individual but, when combined with other information, may directly or indirectly identify a natural person (“**Personal Information**”) made available by Google, You will:
+To the extent that you access, use or otherwise process (i) any information that directly or indirectly identifies a natural person; or (ii) information that is not specifically about an identifiable individual but, when combined with other information, may directly or indirectly identify a natural person (“**Personal Information**”) made available by Google, you will:
 
 1. comply with all privacy, data security, and data protection laws, directives, regulations, and rules in any jurisdiction applicable to you (“Privacy Laws”);
 1. use or otherwise access Personal Information only for purposes which are consistent with the consent obtained by the individual to whom the Personal Information relates  or as expressly permitted in these terms by Google; 
