@@ -39,6 +39,9 @@ You will probably be happiest if you do these steps in order.<br>
 * ```sudo pip install lxml```
 * Before 3.5.0 doesn't work.
 
+**oauth2client** - To run some admin tools
+* ```oauth2client```
+
 <h2>Step 2. Get the code</h2>
 
 <ul><li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
