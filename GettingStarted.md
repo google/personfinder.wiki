@@ -25,7 +25,7 @@ You will probably be happiest if you do these steps in order.<br>
 </font></li></ul>
 
 <b>Latest App Engine SDK for Python</b>
-<ul><li>All platforms:  Download the <b>Linux</b> zip file (regardless of your platform) of Google App Engine SDK for Python from  <a href='https://cloud.google.com/appengine/downloads'>here</a> and unzip in your home directory.</li></ul>
+<ul><li>All platforms:  Follow "Download and install the original App Engine SDK for Python" section in the [download page](https://cloud.google.com/appengine/docs/standard/python/download). So far Person Finder doesn't support `gcloud` command.</li></ul>
 
 <b>py.test</b> — for running unit tests<br>
 <ul><li>All platforms: <code>sudo easy_install-2.7 pytest</code></li></ul>
@@ -85,22 +85,26 @@ If you would like to be able to read and write data in your new repository throu
 
 <h2>Step 6. (optional) Run the app on AppEngine</h2>
 
-Sometimes you may want to run your own Person Finder on AppEngine, not locally, because you want to share the server with others, you want to test something which doesn't work locally, etc.
+To publish your Person Finder so that it's accessible by others, follow steps below to run it on Google App Engine.
 
-First, create a new AppEngine app in [appengine.google.com](http://appengine.google.com). 
+1.  Create a new GCP project and AppEngine application using [the GCP Console](https://console.cloud.google.com/projectselector/appengine/create?lang=python&st=true). 
 
-Next, upload your code to AppEngine by this command. Replace my-app-id with the AppEngine app ID of your app just created:
+    > Note that the **project ID** (not the **project name**) of your GCP project is used as the domain name of your Person Finder (e.g., https://my-project-id.appspot.com). Make sure to specify whatever you want. You can also use a domain name you own ([document](https://cloud.google.com/appengine/docs/standard/python/mapping-custom-domains)).
 
-    tools/gae update app -A my-app-id --oauth2 --noauth_local_webserver
+1.  [Enable billing](https://cloud.google.com/billing/docs/how-to/modify-project) for your GCP project. If you are running a production service, this is required since even a Person Finder with minimal usage doesn't fit in AppEngine's free quota. If you are running Person Finder for development or demo purpose, you can run it in the free quota by temporarily deleting app/cron.yaml before the next "uploading" step.
 
-Now, your Person Finder is available at: http://my-app-id.appspot.com/
+1.  Upload your code to AppEngine by this command. Replace my-app-id with the project ID of your application just created:
 
-If this is the first time to run Person Finder on the AppEngine app, click [Setup datastore] button on the top of the page.
+        tools/gae update app -A my-app-id --noauth_local_webserver
+
+    Now, your Person Finder is available at: https://my-app-id.appspot.com/
+
+1.  If this is the first time to run Person Finder on the AppEngine app, click [Setup datastore] button on the top of the page.
+
+1.  If you are running a production service, you need a bit more configuration before publishing your service. Proceed to [[DeploymentGuide]] for details.
 
 Some tips:
 
-* Person Finder would exceed free quota of AppEngine due to its cron jobs. You can avoid it by temporarily delete app/cron.yaml before uploading.
-* You may need to generate and input your [application specific password](https://security.google.com/settings/security/apppasswords) for tools/console if you have enabled 2-Step-Verification in your Google account.
-* To allow other people to access the admin page of your Person Finder ( http://my-app-id.appspot.com/global/admin ), add them to the admin of your AppEngine app.
+* To allow other people to access the admin page of your Person Finder ( http://my-app-id.appspot.com/global/admin ), add them to the admin of your AppEngine application.
 
 <table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
