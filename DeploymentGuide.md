@@ -1,61 +1,52 @@
 # How to set up your own instance of Person Finder #
 
-**TODO: Update instruction here because it's partially outdated.**
-
 ## Introduction ##
 
-Google's instance of Person Finder runs at http://google.org/personfinder, but you can also use the source code to set up your own completely independent instance.  In order to deploy Person Finder at a new URL for the first time, you need to create a new App Engine app, push the code to it, and then carry out a few configuration steps.
+Google's instance of Person Finder runs at https://google.org/personfinder, but you can also use the source code to set up your own completely independent instance.  In order to deploy Person Finder at a new URL for the first time, you need to create a new App Engine app, push the code to it, and then carry out a few configuration steps.
 
-## Details ##
+## Step 1-6. Run Person Finder on AppEngine ##
 
-In order to deploy on appspot.com you'll need an application id.  You can create one at https://appengine.google.com/.  On the application create page (https://appengine.google.com/start/createapp) you can pick the application identifier (appid) and set some other options.  In particular we recommend picking "High Replication" under storage options.
+First, follow [[GettingStarted]] page up to Step 6. Step 3 and 4 are optional for deployment, but they are still recommended to make sure that you have set up your environment correctly.
 
-Check out the source code, and then change the application field in app.yaml to your new application ID.
+## Step 7. Configure the app for production service ##
 
-Once that's configured, you can upload the code for the new application.  From the root directory you can use the gae tool to perform an upload:
-```
-tools/gae update app
-```
+In the instructions below, replace `my-app-id` with your GCP project ID.
 
-You can access your new release at: http://application-id.appspot.com
+1. Visit https://my-app-id.appspot.com/global/admin , review the **global settings** and change them if necessary, and click [Save these settings].
 
-Once the application is up and running, you should use the console application to set some basic configuration values.
+1. Click the top left icon of the page above to open the menu, and click [Create new repository]. Input a repository name and click [Create].
 
-```
-./tools/console application-id.appspot.com
-```
+1. Review the **repository-specific settings**, change them if necessary, and click [Save these settings].
 
-From the console you'll need to create the first repo:
-```
- Repo(key_name='test').put() 
-```
+1. Set some more global configs via a command line tool.
 
-Once thats done, new repos can be created from the admin page at https://application-id.appspot.com/global/admin .
+    **TODO: Move these to the admin page.**
 
-Next, set global configs in the following table. For those available in the admin page, configure them in https://application-id.appspot.com/global/admin . For others, use the console above. e.g., To set config `captcha_private_key` to `xyz123`, input this in the console:
+    1. Run this in your `pf` directory:
 
-```
-config.set(captcha_private_key=u'xyz123')
-```
+            tools/console my-app-id.appspot.com
 
-Here is an example of a boolean config:
+    1. Set global configs in the following table. e.g., To set config `captcha_private_key` to `xyz123`, input this in the command line tool:
 
-```
-config.set(enable_sms_record_input=True)
-```
+            config.set(captcha_private_key=u'xyz123')
 
-| Config name | Config name in the admin page | Description |
-|-|-|-|
-| amp_analytics_id | n/a | Required if you want to enable Google Analytics for AMP version of your Person Finder. See https://developers.google.com/analytics/devguides/collection/amp-analytics/ |
-| analytics_id | n/a | Required if you want to enable Google Analytics for your Person Finder. See https://www.google.com/analytics/ for how to use Google Analytics and to get an an analytics ID. |
-| brand | Branding | Required. See the admin page. |
-| captcha_secret_key | n/a | Required. See https://developers.google.com/recaptcha/docs/v3 |
-| captcha_site_key | n/a | Required. See https://developers.google.com/recaptcha/docs/v3 |
-| enable_sms_record_input | n/a | Optional. Set this to True to allow to add a person record via SMS. Note that you need a special setup to enable SMS interface. |
-| jp_mobile_carrier_redirect | n/a | Optional. Set this to False unless you are running google.org/personfinder. |
-| maps_api_key | n/a | Required to enable Google Maps integration. See https://developers.google.com/maps/documentation/javascript/get-api-key |
-| notification_email | Notification email | Optional. See the admin page. |
-| privacy_policy_url | n/a | Required. Provide URL of the privacy policy of your organization. |
-| tos_url | n/a | Required. Provide URL of the terms of services of your organization. You can use `%(lang)s` in the URL which is replaced by ISO 639-1 language code e.g., "https://www.google.com/policies/terms/?hl=%(lang)s" |
-| translate_api_key | n/a | Required to enable the use of Google Translate to provide translation of notes. See https://cloud.google.com/translate/docs/ |
-| unreviewed_notes_threshold | Unreviewed notes threshold | Optional. See the admin page. |
+        Input like this for boolean configs:
+
+            config.set(enable_sms_record_input=True)
+
+        You can check the current config by e.g.:
+
+            config.get('captcha_private_key')
+
+| Config name | Description |
+|-|-|
+| amp_analytics_id | Required if you want to enable Google Analytics for AMP version of your Person Finder. See https://developers.google.com/analytics/devguides/collection/amp-analytics/ |
+| analytics_id | Required if you want to enable Google Analytics for your Person Finder. See https://www.google.com/analytics/ for how to use Google Analytics and to get an an analytics ID. |
+| captcha_secret_key | Required. See https://developers.google.com/recaptcha/docs/v3 |
+| captcha_site_key | Required. See https://developers.google.com/recaptcha/docs/v3 |
+| enable_sms_record_input | Optional. Set this to True to allow to add a person record via SMS. Note that you need a special setup to enable SMS interface. |
+| jp_mobile_carrier_redirect | Optional. Set this to False unless you are running google.org/personfinder. |
+| maps_api_key | Required to enable Google Maps integration. See https://developers.google.com/maps/documentation/javascript/get-api-key |
+| privacy_policy_url | Required. Provide URL of the privacy policy of your organization. |
+| tos_url | Required. Provide URL of the terms of services of your organization. You can use `%(lang)s` in the URL which is replaced by ISO 639-1 language code e.g., "https://www.google.com/policies/terms/?hl=%(lang)s" |
+| translate_api_key | Required to enable the use of Google Translate to provide translation of notes. See https://cloud.google.com/translate/docs/ |
