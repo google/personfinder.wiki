@@ -1,5 +1,7 @@
 # How to set up your own instance of Person Finder #
 
+**TODO: Update instruction here because it's partially outdated.**
+
 ## Introduction ##
 
 Google's instance of Person Finder runs at http://google.org/personfinder, but you can also use the source code to set up your own completely independent instance.  In order to deploy Person Finder at a new URL for the first time, you need to create a new App Engine app, push the code to it, and then carry out a few configuration steps.
@@ -28,24 +30,32 @@ From the console you'll need to create the first repo:
  Repo(key_name='test').put() 
 ```
 
-Once thats done, new repos can be created from the admin page at http://test.application-id.appspot.com/admin
+Once thats done, new repos can be created from the admin page at https://application-id.appspot.com/global/admin .
 
-From the console set the following:
-```
-Secret((key_name=u'analytics_id', value=u'<analytics id>').put()  
-```
-
-_See https://www.google.com/analytics/ for how to use Google Analytics and to get an an analytics ID.  This will let you measure the usage of your app._
+Next, set global configs in the following table. For those available in the admin page, configure them in https://application-id.appspot.com/global/admin . For others, use the console above. e.g., To set config `captcha_private_key` to `xyz123`, input this in the console:
 
 ```
-config.set(captcha_private_key=u'private key')
-config.set(captcha_public_key=u'public key' 
+config.set(captcha_private_key=u'xyz123')
 ```
 
-_See https://www.google.com/recaptcha/admin/list to get ReCAPTCHA keys. This is necessary for the CAPTCHA tests that users have to complete in order to do certain actions like deleting or subscribing to records._
+Here is an example of a boolean config:
 
 ```
-config.set(language_api_key=u'<google api key>')
+config.set(enable_sms_record_input=True)
 ```
 
-_See http://code.google.com/apis/loader/signup.html for directions on getting an API key. This is used to enable the use of Google Translate to translate notes._
+| Config name | Config name in the admin page | Description |
+|-|-|-|
+| amp_analytics_id | n/a | Required if you want to enable Google Analytics for AMP version of your Person Finder. See https://developers.google.com/analytics/devguides/collection/amp-analytics/ |
+| analytics_id | n/a | Required if you want to enable Google Analytics for your Person Finder. See https://www.google.com/analytics/ for how to use Google Analytics and to get an an analytics ID. |
+| brand | Branding | Required. See the admin page. |
+| captcha_secret_key | n/a | Required. See https://developers.google.com/recaptcha/docs/v3 |
+| captcha_site_key | n/a | Required. See https://developers.google.com/recaptcha/docs/v3 |
+| enable_sms_record_input | n/a | Optional. Set this to True to allow to add a person record via SMS. Note that you need a special setup to enable SMS interface. |
+| jp_mobile_carrier_redirect | n/a | Optional. Set this to False unless you are running google.org/personfinder. |
+| maps_api_key | n/a | Required to enable Google Maps integration. See https://developers.google.com/maps/documentation/javascript/get-api-key |
+| notification_email | Notification email | Optional. See the admin page. |
+| privacy_policy_url | n/a | Required. Provide URL of the privacy policy of your organization. |
+| tos_url | n/a | Required. Provide URL of the terms of services of your organization. You can use `%(lang)s` in the URL which is replaced by ISO 639-1 language code e.g., "https://www.google.com/policies/terms/?hl=%(lang)s" |
+| translate_api_key | n/a | Required to enable the use of Google Translate to provide translation of notes. See https://cloud.google.com/translate/docs/ |
+| unreviewed_notes_threshold | Unreviewed notes threshold | Optional. See the admin page. |
