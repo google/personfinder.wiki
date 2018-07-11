@@ -35,6 +35,21 @@ For Person Finder running on AppEngine:
     config.get_for_repo("japan", "per_repo_conf_name")
     config.set_for_repo("japan", per_repo_conf_name="conf_value")
 
+## List of configs
+
+Unfortunately there is no canonical place which lists all configs used in Person Finder currently.
+
+Look up inside [app/resources/admin.html.template](https://github.com/google/personfinder/blob/master/app/resources/admin.html.template) for those availabe in the admin page.
+
+These are configs you need to configure from the command line:
+
+| Config name | Type | Description |
+|-|-|-|
+| enable_sms_record_input | global | Optional. Set this to True to allow to add a person record via SMS. SMS support is currently only available for google.org/personfinder. |
+| jp_mobile_carrier_redirect | global | Optional. Redirects phone number searches to mobile carrier sites in Japan. Set this to False unless you are running google.org/personfinder. |
+
+There are also some configs only used internally in code. You can only find them in code.
+
 ## Implementation
 
 [app/config.py](https://github.com/google/personfinder/blob/master/app/config.py)
