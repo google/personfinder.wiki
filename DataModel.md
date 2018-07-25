@@ -5,9 +5,9 @@
 
 The data model is defined in `app/model.py`.
 
-The schema for storing information about missing people closely follows the [PFIF 1.2](http://zesty.ca/pfif) model.
+The schema for storing information about missing people closely follows the [PFIF 1.4](http://zesty.ca/pfif) model.
 
-Each person corresponds to a `Person` entity (which has a set of fields defined in PFIF 1.2).  Associated with each `Person` entity, there can be any number of `Note` entities (whose fields are also defined in PFIF 1.2).
+Each person corresponds to a `Person` entity (which has a set of fields defined in PFIF 1.4).  Associated with each `Person` entity, there can be any number of `Note` entities (whose fields are also defined in PFIF 1.4).
 
 The database is partitioned according to **repository**.  For example, `person-finder.appspot.com/foo` and `person-finder.appspot.com/bar` will look and behave like two separate instances of Person Finder, each with their own separate database.  But, it is really just a single application, where all the `Person` and `Note` entities have a `repo` field and all queries filter on the repository.
 
