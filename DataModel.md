@@ -26,8 +26,6 @@ We also keep a few other kinds of entities in the datastore.<br>
 <br>
 <b><code>Authorization</code></b> entities control access to the data through the feeds and the read/write API.  Clients of the API have to specify an authorization token.  Each <code>Authorization</code> entity specifies what powers are associated with a given authorization token.<br>
 <br>
-<b><code>Secret</code></b> entities are for cryptographic keys.  Right now there is just one signing key used to create tokens for viewing contact information or letting users delete records that they posted.<br>
-<br>
 <b><code>Counter</code></b> entities are used to store counts of how many records are in the database, for reporting and charting.<br>
 <br>
 <b><code>StaticSiteMapInfo</code></b> and <b><code>SiteMapPingStatus</code></b> are used to store information for site maps (for indexing by search engines).  This feature is not used much and will probably be removed.<br>
