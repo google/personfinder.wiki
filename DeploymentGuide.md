@@ -14,6 +14,8 @@ In the instructions below, replace `my-app-id` with your GCP project ID.
 
 1. Visit https://my-app-id.appspot.com/global/admin , review **Global settings** and change them if necessary, and click [Save these settings]. You should at least fill in fields marked **(required)**.
 
+    * reCAPTCHA and Google Translate API keys are prefilled with dummy keys for development purpose. Make sure to replace them with your actual keys before publishing your Person Finder.
+
 1. Click the top left icon of the page above to open the menu, and click [Create new repository]. Input a repository name and click [Create].
 
 1. Review **Repository settings**, change them if necessary, and click [Save these settings].
