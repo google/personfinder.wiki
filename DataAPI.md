@@ -6,6 +6,7 @@ The Person Finder application stores and exports records using the People Finder
 If you'd like to automatically detect when Google Person Finder launches a new repository, see [RepositoryFeed](https://github.com/google/personfinder/wiki/RepositoryFeed).
 
 <h3>Table of contents</h3>
+
 - [Requesting an API key for an existing Person Finder repository](#request_api_key)
 - [Using the Person Finder search API](#search)
 - [Uploading data into Person Finder](#write)
