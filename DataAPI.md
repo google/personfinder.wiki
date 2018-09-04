@@ -3,7 +3,10 @@ The Person Finder application stores and exports records using the People Finder
   * [PFIF 1.4 specification](http://zesty.ca/pfif/1.4)
   * [PFIF FAQ and implementation guidelines](http://zesty.ca/pfif/faq.html)
 
-If you'd like to automatically detect when Google Person Finder launches a new repository, see [RepositoryFeed](https://github.com/google/personfinder/wiki/RepositoryFeed).
+Hints:
+
+  * If you'd like to automatically detect when Google Person Finder launches a new repository, see [RepositoryFeed](https://github.com/google/personfinder/wiki/RepositoryFeed).
+  * If you prefer to upload into Person Finder in CSV format instead of XML, see [[ImportCSV]].
 
 <h3>Table of contents</h3>
 
