@@ -39,6 +39,9 @@ You will probably be happiest if you do these steps in order.<br>
 * ```sudo pip install lxml```
 * Before 3.5.0 doesn't work.
 
+**cssselect**
+* ```sudo pip install cssselect```
+
 **oauth2client** - To run some admin tools
 * ```oauth2client```
 
