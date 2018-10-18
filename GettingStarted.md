@@ -25,7 +25,7 @@ You will probably be happiest if you do these steps in order.<br>
 </font></li></ul>
 
 <b>Latest App Engine SDK for Python</b>
-<ul><li>All platforms:  Follow "Download and install the original App Engine SDK for Python" section in the [download page](https://cloud.google.com/appengine/docs/standard/python/download). So far Person Finder doesn't support `gcloud` command.</li></ul>
+<ul><li>All platforms:  Follow "Download and install the original App Engine SDK for Python" section in the <a href="https://cloud.google.com/appengine/docs/standard/python/download">download page</a>. So far Person Finder doesn't support `gcloud` command.</li></ul>
 
 <b>py.test</b> — for running unit tests<br>
 <ul><li>All platforms: <code>sudo easy_install-2.7 pytest</code></li></ul>
