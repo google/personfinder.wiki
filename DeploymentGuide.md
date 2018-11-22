@@ -4,11 +4,11 @@
 
 Google's instance of Person Finder runs at https://google.org/personfinder, but you can also use the source code to set up your own completely independent instance.  In order to deploy Person Finder at a new URL for the first time, you need to create a new App Engine app, push the code to it, and then carry out a few configuration steps.
 
-## Step 1-6. Run Person Finder on AppEngine ##
+## Step 1-7. Run Person Finder on AppEngine ##
 
-First, follow [[GettingStarted]] page up to Step 6. Step 3 and 4 are optional for deployment, but they are still recommended to make sure that you have set up your environment correctly.
+First, follow [[GettingStarted]] page up to Step 7. Step 3 and 4 are optional for deployment, but they are still recommended to make sure that you have set up your environment correctly.
 
-## Step 7. Configure the app for production service ##
+## Step 8. Configure the app for production service ##
 
 In the instructions below, replace `my-app-id` with your GCP project ID.
 
