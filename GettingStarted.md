@@ -103,3 +103,14 @@ Some tips:
 * To allow other people to access the admin page of your Person Finder ( http://my-app-id.appspot.com/global/admin ), add them to the admin of your AppEngine application.
 
 <table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
+
+<h2>Step 7. (optional) Enable Google Cloud Storage</h2>
+
+This step is required only if you want to enable a feature to export records as CSV from a web UI (http://**my-app-id**.appspot.com/**repo**/api/import). Note that the feature only works on a remote App Engine app, not on a local dev app server.
+
+1. Activate the default Cloud Storage bucket for your app by:
+   * Click Create under Default Cloud Storage Bucket in the [App Engine settings page](https://console.cloud.google.com/appengine/settings) for your App Engine project ([details](https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/setting-up-cloud-storage#activating_a_cloud_storage_bucket)).
+1. Add the service account of you App Engine app (**my-app-id**@appspot.gserviceaccount.com) as a project editor in the [IAM settings page](https://console.cloud.google.com/iam-admin/iam) for your App Engine project.
+1. [Enable Cloud Storage API](https://console.developers.google.com/apis/api/storage-api.googleapis.com/overview) for your App Engine project.
+
+It may take a few minutes for the settings to take effect.
