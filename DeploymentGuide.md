@@ -21,3 +21,5 @@ In the instructions below, replace `my-app-id` with your GCP project ID.
 1. Review **Repository settings**, change them if necessary, and click [Save these settings].
 
 1. Visit https://my-app-id.appspot.com/ and review the site.
+
+1. Optionally, configure it to ping search engine index servers when a repository is created or edited. This isn't enabled by default, as we wouldn't want development instances to ping those servers, but you can enable it by [setting the `ping_sitemap_indexers` config option](https://github.com/google/personfinder/wiki/Config#list-of-configs) to True.
