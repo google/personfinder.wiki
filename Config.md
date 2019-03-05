@@ -47,6 +47,7 @@ These are configs you need to configure from the command line:
 |-|-|-|
 | enable_sms_record_input | global | Optional. Set this to True to allow to add a person record via SMS. SMS support is currently only available for google.org/personfinder. |
 | jp_mobile_carrier_redirect | global | Optional. Redirects phone number searches to mobile carrier sites in Japan. Set this to False unless you are running google.org/personfinder. |
+| ping_sitemap_indexers | global | Optional, defaults to False. Ping search engine indexers with a sitemap when a repo is created or edited. |
 
 There are also some configs only used internally in code. You can only find them in code.
 
