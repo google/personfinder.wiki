@@ -28,6 +28,8 @@ For Person Finder running on AppEngine:
 
 ## Read/write configs programatically:
 
+For calls from within handlers (or anywhere else a Configuration object is available), prefer using the Configuration object's `get` function as it's more efficient. Otherwise, use the config module:
+
     import config
     
     config.get("global_conf_name")
