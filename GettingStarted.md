@@ -39,8 +39,13 @@ You will probably be happiest if you do these steps in order.<br>
 
 <h2>Step 2. Get the code</h2>
 
-<ul><li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
-<blockquote><code>git clone https://github.com/google/personfinder.git pf</code></blockquote></li></ul>
+<ul>
+<li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
+<blockquote><code>git clone https://github.com/google/personfinder.git pf</code></blockquote></li>
+<li>Install the app's dependencies into the app/vendors directory:<br>
+<code>pip install -r requirements.txt -t app/vendors</code><br>
+(Note that these are different than the dependencies installed above: for example, the dependencies above include libraries used for development but not used by the app's code itself.)
+</ul>
 
 <h2>Step 3. Run the app locally</h2>
 
