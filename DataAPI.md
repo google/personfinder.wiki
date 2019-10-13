@@ -21,7 +21,7 @@ Hints:
 To search, download data from, or upload data to an existing Google Person Finder repository, you need an API key.  <font color='#a00'>Note: You don't need an API key from Google for instances of the Person Finder application that you launch yourself.  API keys from Google are only required for access to repositories hosted at google.org/personfinder that Google manages for major disaster events.</font>
 
 <ul><li><b>If you are developing an application, you can use our <a href='https://google.org/personfinder/test'>"test" repository</a> with an API key 43HxMWGBijFaYEr5</b> . When you upload data with the key, use a domain name testkey.personfinder.google.org as the prefix of record IDs.<br>
-</li><li>For access to other repositories, <a href='https://support.google.com/personfinder/contact/pf_api?rd=1'>request an API key here</a>. The three types of access you can apply for are:<br>
+</li><li>For access to other repositories, <a href='https://docs.google.com/forms/d/e/1FAIpQLSebbjHsLhDiF-_QUKoxiB5YSjVxKmu7wIwpEv3tn7uFs0_pXQ/viewform?usp=sf_link'>request an API key here</a>. The three types of access you can apply for are:<br>
 <ul><li>Search: Allows you to retrieve data based on a search query.<br>
 </li><li>Write: Allows you to publish records to the database.<br>
 </li><li>Read: Allows you to retrieve all records in the database.</li></ul></li></ul>
