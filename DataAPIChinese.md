@@ -14,7 +14,7 @@ Google网上寻人应用可以存储和导出基于XML的 People Finder Intercha
 <font color='#a00'>提示：如果自己发布一个网上寻人应用，并不需要Google的API key。只有在访问放在 google.org/personfinder 上由Google管理的大规模灾害数据库时，才需要Google的API key。</font>
 
 <ul><li><b>If you are developing an application, you can use our <a href='https://google.org/personfinder/test'>"test" repository</a> with an API key 43HxMWGBijFaYEr5</b> . When you upload data with the key, use a domain name testkey.personfinder.google.org as the prefix of record IDs.<br>
-</li><li>要访问其他数据库，<a href='https://support.google.com/personfinder/contact/pf_api?rd=1'>在这里申请API key</a>. 可以申请三种访问类型：<br>
+</li><li>要访问其他数据库，<a href='https://docs.google.com/forms/d/e/1FAIpQLSebbjHsLhDiF-_QUKoxiB5YSjVxKmu7wIwpEv3tn7uFs0_pXQ/viewform?usp=sf_link'>在这里申请API key</a>. 可以申请三种访问类型：<br>
 <ul><li>搜索：可以通过搜索查询取得数据<br>
 </li><li>读取：可以读取数据库的所有记录<br>
 </li><li>写入：可以发布记录到数据库</li></ul></li></ul>
