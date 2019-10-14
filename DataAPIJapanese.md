@@ -13,7 +13,7 @@
 
 <ul><li><b>アプリケーションを開発している方は、<a href='https://google.org/personfinder/test'>"test"リポジトリ</a>にAPIキー 43HxMWGBijFaYEr5 でアクセスできます。</b> このキーで書き込みを行う場合は、レコードIDのプレフィックスとしてドメイン名 testkey.personfinder.google.org を使用してください。</li></ul>
 
-<ul><li>他のリポジトリにアクセスするには、<a href='https://support.google.com/personfinder/contact/pf_api'>こちら</a>からAPIキーを申請してください。アクセスタイプには３つの種類があります。<br>
+<ul><li>他のリポジトリにアクセスするには、<a href='https://docs.google.com/forms/d/e/1FAIpQLSebbjHsLhDiF-_QUKoxiB5YSjVxKmu7wIwpEv3tn7uFs0_pXQ/viewform?usp=sf_link'>こちら</a>からAPIキーを申請してください。アクセスタイプには３つの種類があります。<br>
 <ul><li>検索：検索クエリに基づいたデータの取得が可能になります<br>
 </li><li>読み取り：データベース上のすべてのレコードを取得できます<br>
 </li><li>書き込み：データベース上にレコードを追加できます</li></ul></li></ul>
