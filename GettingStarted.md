@@ -34,7 +34,7 @@ You will probably be happiest if you do these steps in order.<br>
 </li><li>Mac OS 10.8: <a href='http://www.ellert.se/PKGS/gettext-0.18.1.1-u/10.8/gettext.pkg.tar.gz'>Download</a>, double-click, and install.</li></ul>
 
 <b>PIL 1.1.7</b> — optional, only needed if you want to test photo uploading locally<br>
-<ul><li>All platforms: <a href='http://effbot.org/downloads/Imaging-1.1.7.tar.gz'>Download</a> then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code> inside the extracted directory.<br>
+<ul><li>All platforms: <a href='http://effbot.org/downloads/Imaging-1.1.7.tar.gz'>Download</a> then <code>tar xvf</code> and <code>sudo python2.7 setup.py install</code> inside the extracted directory.<br>
 </font></li></ul>
 
 <h2>Step 2. Get the code</h2>
