@@ -26,7 +26,7 @@ You will probably be happiest if you do these steps in order.<br>
 </ul>
 
 **Some python libraries available via PIP**
-* ```pip install pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf```
+* ```pip install pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf parameterized```
 
 <b>Gettext</b> — for internationalization<br>
 <ul><li>Linux: <code>sudo apt-get install gettext</code>
