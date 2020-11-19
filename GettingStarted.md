@@ -27,7 +27,7 @@ You will probably be happiest if you do these steps in order.<br>
 
 <b>Some python libraries available via PIP</b>
 * Optional but if you want to use `virtualenv`, make sure to install and activate if before you run the following `pip` (see below)
-* ```pip install pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf parameterized flake9```
+* ```pip install pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf parameterized flake8```
 
 <b>virtualenv</b> — optional, only needed if you want separate Python environment for this project from others.
 ```
