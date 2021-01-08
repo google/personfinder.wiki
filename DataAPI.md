@@ -58,7 +58,7 @@ You can also push one or more PFIF records to the Person Finder by posting an XM
 
 PFIF 1.1, 1.2, 1.3, and <a href='http://zesty.ca/pfif/1.4'>1.4</a> (<a href='http://zesty.ca/pfif/1.4/examples.html'>Example</a>) are accepted. Note that:<br>
 <ul><li>You will need an API key (see the section above for instructions on obtaining a key).<br>
-</li><li>person_record_id and note_record_id must be in the form of <font color='#a00'><i>domain_name</i></font>/<font color='#a00'><i>unique_string</i></font> e.g., example.com/113 . <font color='#a00'><i>domain_name</i></font> must be the one you specified in the "Domain Name" field of <a href='https://support.google.com/personfinder/contact/pf_api?rd=1'>the API key request form</a>. If you use the "test" repository, it must be testkey.personfinder.google.org .</li></ul>
+</li><li>person_record_id and note_record_id must be in the form of <font color='#a00'><i>domain_name</i></font>/<font color='#a00'><i>unique_string</i></font> e.g., example.com/113 . <font color='#a00'><i>domain_name</i></font> must be the one you specified in the "Domain Name" field of <a href='https://docs.google.com/forms/d/e/1FAIpQLSebbjHsLhDiF-_QUKoxiB5YSjVxKmu7wIwpEv3tn7uFs0_pXQ/viewform?usp=sf_link'>the API key request form</a>. If you use the "test" repository, it must be testkey.personfinder.google.org .</li></ul>
 
 Once you have prepared an XML file, you can use the following command to upload it:<br>
 <br>
