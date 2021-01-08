@@ -70,7 +70,7 @@ XMLファイルを以下のURLにPOSTすることでパーソンファインダ�
 
 PFIF1.1, 1.2, 1.3, <a href='http://zesty.ca/pfif/1.4'>1.4</a> (<a href='http://zesty.ca/pfif/1.4/examples.html'>例</a>)が使用可能です。注:<br>
 <ul><li>APIキーが必要です(キーを取得する方法については、上の節を参照してください)。<br>
-</li><li>person_record_id と note_record_id は <font color='#a00'><i>domain_name</i></font>/<font color='#a00'><i>unique_string</i></font> の形式である必要があります(例: example.com/113 )。<font color='#a00'><i>domain_name</i></font> は<a href='https://support.google.com/personfinder/contact/pf_api?rd=1'>APIキー申請フォーム</a>で"Domain Name"の欄に書いたものと同一である必要があります。"test"リポジトリを使う場合は testkey.personfinder.google.org を使用してください。</li></ul>
+</li><li>person_record_id と note_record_id は <font color='#a00'><i>domain_name</i></font>/<font color='#a00'><i>unique_string</i></font> の形式である必要があります(例: example.com/113 )。<font color='#a00'><i>domain_name</i></font> は<a href='https://docs.google.com/forms/d/e/1FAIpQLSebbjHsLhDiF-_QUKoxiB5YSjVxKmu7wIwpEv3tn7uFs0_pXQ/viewform?usp=sf_link'>APIキー申請フォーム</a>で"Domain Name"の欄に書いたものと同一である必要があります。"test"リポジトリを使う場合は testkey.personfinder.google.org を使用してください。</li></ul>
 
 XMLファイルの準備が整ったら、以下のコマンドでアップロードしてください。<br>
 <br>
