@@ -19,7 +19,7 @@ You will probably be happiest if you do these steps in order.<br>
 <b>Git</b> — for revision control (you may already have this; try running "git" to check)<br>
 <ul><li>All platforms: Download from <a href='http://git-scm.com/'>http://git-scm.com/</a> and install.</li></ul>
 
-<b>Latest Google Cloud SDK (App Engine SDK is included)</b>
+<b>Latest App Engine SDK for Python</b>
 <ul>
   <li>All platforms:  Follow "Installation instructions" section in the <a href="https://cloud.google.com/sdk/docs/install">instructions</a>. Use the provided script to add it to your path. Person Finder has not fully migrated from `appcfg` command to `gcloud` command</li>
   <li>Set environment variable APPENGINE_DIR to point to google_appengine directory of the SDK (e.g. <code>$HOME/opt/google-cloud-sdk/platform/google_appengine</code>.</li>
@@ -66,7 +66,7 @@ In one terminal, start a local server with this command:
 
 <blockquote><code>dev_appserver.py app</code> <font color='#ccc'># Brings up a local dev_appserver on port 8080</font></blockquote>
 
-Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8080/</a> in a browser.
+Now you should be able to use the app by going to <a href='http://localhost:8080/'>http://localhost:8080/</a> in a browser.
 
 If this is the first time to run Person Finder on your machine, the page should show [Setup datastore] button at the top. Click it to initialize the database. It also creates a few example repositories such as "haiti" and "japan", which will appear in the list on the left of the homepage. See the next section to know what is "repository".
 
@@ -88,9 +88,9 @@ See [[HowToTest]] for more advanced way to run tests (e.g., run unit and server 
 
 Person Finder usually has one repository per crisis incident.  Each repository can be customized with a title, set of languages, announcements, and other settings.<br>
 <br>
-To create a new repository, go to the administration page at <code>http://localhost:8000/haiti/admin</code> and next to "Select a repository" choose "Create new...", then fill in the box with a new repository identifier and click Create.  You can then edit the settings page for your newly created repository and click "Save these settings" to save your edits.<br>
+To create a new repository, go to the administration page at <code>http://localhost:8080/haiti/admin</code> and next to "Select a repository" choose "Create new...", then fill in the box with a new repository identifier and click Create.  You can then edit the settings page for your newly created repository and click "Save these settings" to save your edits.<br>
 <br>
-If you would like to be able to read and write data in your new repository through the Person Finder API, you will need to create an API key, which you can do at <code>http://localhost:8000/</code><font color='#800'><var>repo</var></font><code>/admin/api_keys</code> (replace <font color='#800'><var>repo</var></font> with your repository identifier).
+If you would like to be able to read and write data in your new repository through the Person Finder API, you will need to create an API key, which you can do at <code>http://localhost:8080/</code><font color='#800'><var>repo</var></font><code>/admin/api_keys</code> (replace <font color='#800'><var>repo</var></font> with your repository identifier).
 
 <h2>Step 6. (optional) Run the app on AppEngine</h2>
 
