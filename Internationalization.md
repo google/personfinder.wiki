@@ -30,7 +30,7 @@ Take the following steps to add a new language:<br>
 </li><li>Add the new language to <code>LANGUAGE_ENDONYMS</code> and <code>LANGUAGE_EXONYMS</code> in <code>app/utils.py</code>
 </li><li>Add the new language to the <code>lang-test</code> subdomain in <code>tools/setup.py</code>
 </li><li>Run the tests as explained in <a href='HowToDevelop'>HowToDevelop</a>
-</li><li>Run <code>tools/gae run app</code> and then go to <code>http://localhost:8080/?subdomain=lang-test</code> to try out the new language<br>
+</li><li>Run <code>dev_appserver.py app</code> and then go to <code>http://localhost:8080/?subdomain=lang-test</code> to try out the new language<br>
 </li><li>If everything looks good, run <code>hg add</code> to add your new message files, commit, and request a code review</li></ul>
 
 <table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
