@@ -59,7 +59,7 @@ All the following commands should be done from the application directory (the `p
 
 In one terminal, start a local server with this command:
 
-> `tools/gae run app` <font color='#ccc'># Brings up a local dev_appserver, serving on localhost:8000 by default</font>
+> `dev_appserver.py app` <font color='#ccc'># Brings up a local dev_appserver, serving on localhost:8080 by default</font>
 
 With the app server running, open a separate terminal and connect to the app's datastore with the command:
 
