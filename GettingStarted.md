@@ -19,7 +19,7 @@ You will probably be happiest if you do these steps in order.<br>
 <b>Git</b> — for revision control (you may already have this; try running "git" to check)<br>
 <ul><li>All platforms: Download from <a href='http://git-scm.com/'>http://git-scm.com/</a> and install.</li></ul>
 
-<b>Latest App Engine SDK for Python</b>
+<b>Latest Google Cloud SDK (App Engine SDK is included)</b>
 <ul>
   <li>All platforms:  Follow "Installation instructions" section in the <a href="https://cloud.google.com/sdk/docs/install">instructions</a>. Use the provided script to add it to your path. Person Finder has not fully migrated from `appcfg` command to `gcloud` command</li>
   <li>Set environment variable APPENGINE_DIR to point to google_appengine directory of the SDK (e.g. <code>$HOME/opt/google-cloud-sdk/platform/google_appengine</code>.</li>
