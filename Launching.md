@@ -20,7 +20,7 @@ Then, at <a href='http://appengine.google.com/'>http://appengine.google.com/</a>
 
 Run this command in your application directory:<br>
 <br>
-<blockquote><code>tools/gae update app -A APPID</code> <font color='#ccc'># Deploys your code to the application named APPID</font></blockquote>
+<blockquote><code>gcloud app deploy app/app.yaml --project <my-app-id> --no-promote</code> <font color='#ccc'># Deploys your code to the application named <my-app-id></font></blockquote>
 
 You'll be asked for your Google username and password, and in a few minutes, the current version of the code on your computer will be installed and running on Google App Engine.<br>
 <br>
