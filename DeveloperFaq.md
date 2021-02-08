@@ -13,11 +13,11 @@ If you're running a local development appserver, check the console for error mes
 
 This means that either an index definition is missing from app/index.yaml, or the index is defined but isn't built yet.  Go to your application dashboard at http://appspot.com/ and check the "Datastore Indexes" page.  All the indexes should be "Serving"; if they are still "Building" then you just have to wait.  Unfortunately this can take a long time (hours in some cases).
 
-### tools/gae run app returns "Could not find google\_appengine directory.  Please set APPENGINE\_DIR." ###
+### A command in tools/ returns "Could not find google\_appengine directory.  Please set APPENGINE\_DIR." ###
 
-This means that it can not find where you installed appengine.
+This means that it can not find where you installed Google Cloud SDK (and appengine).
 [common.sh](http://code.google.com/p/googlepersonfinder/source/browse/tools/common.sh) is looking into you HOME directory or in a env variable $APPENGINE\_DIR to find google\_appengine but could not find it.
-When installing appengine, make sure to unzip it into your home directory.
+When installing Google Cloud SDK (and appengine), make sure to install it as per [GettingStarted](https://github.com/google/personfinder/wiki/GettingStarted).
 
 
 ### hg commit says "No username found" ###
