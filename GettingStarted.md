@@ -21,8 +21,8 @@ You will probably be happiest if you do these steps in order.<br>
 
 <b>Latest App Engine SDK for Python</b>
 <ul>
-  <li>All platforms:  Follow "Download and install the original App Engine SDK for Python" section in the <a href="https://cloud.google.com/appengine/docs/standard/python/download">download page</a>. So far Person Finder doesn't support `gcloud` command.</li>
-  <li>Set environment variable APPENGINE_DIR to point to google_appengine directory of the SDK.</li>
+  <li>All platforms:  Follow "Installation instructions" section in the <a href="https://cloud.google.com/sdk/docs/install">instructions</a>. Use the provided script to add it to your path. Person Finder has not fully migrated from `appcfg` command to `gcloud` command</li>
+  <li>Set environment variable APPENGINE_DIR to point to google_appengine directory of the SDK (e.g. <code>$HOME/opt/google-cloud-sdk/platform/google_appengine</code>.</li>
 </ul>
 
 <b>Some python libraries available via PIP</b>
@@ -64,9 +64,9 @@ All the following commands should be done from the application directory (the <c
 
 In one terminal, start a local server with this command:
 
-<blockquote><code>tools/gae run app --port=8000</code> <font color='#ccc'># Brings up a local dev_appserver on port 8000</font></blockquote>
+<blockquote><code>dev_appserver.py app</code> <font color='#ccc'># Brings up a local dev_appserver on port 8080</font></blockquote>
 
-Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8000/</a> in a browser.
+Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8080/</a> in a browser.
 
 If this is the first time to run Person Finder on your machine, the page should show [Setup datastore] button at the top. Click it to initialize the database. It also creates a few example repositories such as "haiti" and "japan", which will appear in the list on the left of the homepage. See the next section to know what is "repository".
 
@@ -104,7 +104,7 @@ To publish your Person Finder so that it's accessible by others, follow steps be
 
 1.  Upload your code to AppEngine by this command. Replace my-app-id with the project ID of your application just created:
 
-        tools/gae update app -A my-app-id --noauth_local_webserver
+        gcloud app deploy app/app.yaml --project <my-app-id> --no-promote
 
     Now, your Person Finder is available at: https://my-app-id.appspot.com/
 
