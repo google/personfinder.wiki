@@ -63,7 +63,7 @@ In one terminal, start a local server with this command:
 
 With the app server running, open a separate terminal and connect to the app's datastore with the command:
 
-> `tools/console` <font color='#ccc'># Connects to localhost port 8000 by default</font>
+> `tools/console localhost:8080` <font color='#ccc'># Connects to localhost port 8080</font>
 
 At the Python prompt that appears, enter this command to set up the datastore:
 
