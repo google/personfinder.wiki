@@ -69,3 +69,12 @@ See [[Config]].
     $ ./tools/unit_tests -k test_sms_render_person  # Test method name
     $ ./tools/server_tests -k PersonNoteTests  # Test class name
     $ ./tools/server_tests -k test_seeking_someone_regular_by_full_text_search  # Test method name
+
+### I got an OAuth error when I try to access a production server with tools/console. ###
+
+    Authorization Error
+    Error 401: invalid_client
+    The OAuth client was not found.
+
+Set up appropriate Application Default Credentials (ADC) to access a production host such as `googlepersonfinder.appspot.com`.
+Please refer to the [official document](https://cloud.google.com/sdk/gcloud/reference/auth/application-default).
