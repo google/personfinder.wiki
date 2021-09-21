@@ -25,17 +25,17 @@ You will probably be happiest if you do these steps in order.<br>
   <li>Set environment variable APPENGINE_DIR to point to google_appengine directory of the SDK (e.g. <code>$HOME/opt/google-cloud-sdk/platform/google_appengine</code>.</li>
 </ul>
 
-<b>Some python libraries available via PIP</b>
-* Optional but if you want to use `virtualenv`, make sure to install and activate if before you run the following `pip` (see below)
-* ```pip install pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf parameterized flake8```
-
-<b>virtualenv</b> — optional, only needed if you want separate Python environment for this project from others.
+<b>Optional: virtualenv</b> — optional, only needed if you want separate Python environment for this project from others.
 ```
 pip install virtualenv
 python -m virtualenv venv 
-source venv/bin/activate. # Activate the virtual environment
+source venv/bin/activate # Activate the virtual environment
 ```
 Typical shell prompt indicates that you are in `venv` - e.g. `(venv) ...`. If not, make sure your version is pointing to `venv` directory created above by `pip --version` etc.
+
+<b>Python libraries available via PIP</b>
+* If you want to use `virtualenv`, make sure to install and activate if before you run the following `pip` (see above).
+* ```pip install 'rsa==4.0' pytest 'lxml>=3.5.0' cssselect oauth2client modernize mock pylint yapf parameterized flake8```
 
 <b>Gettext</b> — for internationalization<br>
 <ul><li>Linux: <code>sudo apt-get install gettext</code>
